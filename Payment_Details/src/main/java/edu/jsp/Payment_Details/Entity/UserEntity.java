@@ -3,6 +3,10 @@ package edu.jsp.Payment_Details.Entity;
 import java.time.LocalDateTime;
 import java.util.List;
 
+import org.hibernate.annotations.Cache;
+import org.hibernate.annotations.CacheConcurrencyStrategy;
+
+import jakarta.persistence.Cacheable;
 import jakarta.persistence.CascadeType;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
@@ -14,9 +18,10 @@ import jakarta.persistence.Table;
 
 @Entity
 @Table(name = "user_details")
+@Cacheable
+@Cache(usage = CacheConcurrencyStrategy.READ_WRITE) 
 public class UserEntity {
 
-	
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	private int user_id;
