@@ -22,8 +22,8 @@ import jakarta.persistence.Table;
 
 @Entity
 @Table(name = "payment_Details")
-@Cacheable
-@Cache(usage = CacheConcurrencyStrategy.READ_WRITE)
+//@Cacheable
+//@Cache(usage = CacheConcurrencyStrategy.READ_WRITE)
 public class PaymentEntity {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -40,15 +40,6 @@ public class PaymentEntity {
 	private String updateby;
     @Column(name = "update_At")
 	private LocalDateTime updateat;
-    @ManyToOne(cascade = CascadeType.ALL) 
-    @JoinColumn(name="userid")
-    private UserEntity userEntity;
-	public UserEntity getUserEntity() {
-	return userEntity;
-    }
-    public void setUserEntity(UserEntity userEntity) {
-	this.userEntity = userEntity;
-    }
 	public int getPayment_id() {
 		return payment_id;
 	}

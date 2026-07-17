@@ -18,8 +18,8 @@ import jakarta.persistence.Table;
 
 @Entity
 @Table(name = "user_details")
-@Cacheable
-@Cache(usage = CacheConcurrencyStrategy.READ_WRITE) 
+//@Cacheable
+//@Cache(usage = CacheConcurrencyStrategy.READ_WRITE) 
 public class UserEntity {
 
 	@Id
@@ -37,15 +37,6 @@ public class UserEntity {
 	private LocalDateTime updateAt;
 	@Column(name = "password")
 	private String  password;
-	 @OneToMany(mappedBy = "userEntity",cascade = CascadeType.ALL)
-	private List <PaymentEntity> payment;
-	
-	public List<PaymentEntity> getPayment() {
-		return payment;
-	}
-	 public void setPayment(List<PaymentEntity> payment) {
-		 this.payment = payment;
-	 }
 	public int getUser_id() {
 		return user_id;
 	}

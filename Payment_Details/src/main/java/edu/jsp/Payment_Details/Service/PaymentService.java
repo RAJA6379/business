@@ -8,13 +8,13 @@ import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import edu.jsp.Payment_Details.Doa.Doa;
+import edu.jsp.Payment_Details.Doa.PaymentDoa;
 import edu.jsp.Payment_Details.Entity.PaymentEntity;
 
 @Service
-public class service {
+public class PaymentService {
 	@Autowired
-    Doa doa;  
+    PaymentDoa doa;  
 	
 	public PaymentEntity save(PaymentEntity user) {
 		try {

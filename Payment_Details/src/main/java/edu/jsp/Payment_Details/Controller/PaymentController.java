@@ -15,16 +15,16 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import edu.jsp.Payment_Details.Entity.PaymentEntity;
-import edu.jsp.Payment_Details.Service.service;
+import edu.jsp.Payment_Details.Service.PaymentService;
 
 
 @RestController
 @Component
 @RequestMapping("/payment")
-public class Controller {
+public class PaymentController {
   
 	@Autowired
-	service server;
+	PaymentService server;
 	
 	
 	@PostMapping("/save")
@@ -42,6 +42,5 @@ public class Controller {
 	@DeleteMapping("delete/{id}")
 	public PaymentEntity delete (@PathVariable (name = "id") int id) {
 		return server.delete(id);
-		
 	}
 }
