@@ -29,10 +29,4 @@ public class UserLoginController {
 	public List <UserLoginEntity> getall(){
 		return service.getall();
 	}
-	
-	@GetMapping("/disable/{id}")
-	public UserLoginEntity disable(@PathVariable int id) {
-		return service.disable(id);
-		
-	}
 }
