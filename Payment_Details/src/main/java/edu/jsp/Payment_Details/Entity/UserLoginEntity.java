@@ -13,6 +13,13 @@ public class UserLoginEntity {
 	private int id;
 	private String email;
 	private String password;
+    //private String newPassword;
+	/*public String getNewpassword() {
+		return newPassword;
+	}
+	public void setNewpassword(String newpassword) {
+		this.newPassword = newpassword;
+	}*/
 	public int getId() {
 		return id;
 	}
@@ -31,5 +38,9 @@ public class UserLoginEntity {
 	public void setPassword(String password) {
 		this.password = password;
 	}
-	
+	public void setpassword(String newPassword) {
+		// TODO Auto-generated method stub
+		this.password = newPassword;
+		
+	}
 }
