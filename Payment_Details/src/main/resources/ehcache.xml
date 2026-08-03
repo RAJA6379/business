@@ -11,7 +11,7 @@
         <heap unit="entries">1000</heap>
 
         <expiry>
-            <ttl unit="minutes">10</ttl>
+            <ttl unit="minutes">100</ttl>
         </expiry>
     </cache>
 

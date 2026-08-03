@@ -18,8 +18,8 @@ import jakarta.persistence.Table;
 
 @Entity
 @Table(name = "user_details")
-//@Cacheable
-//@Cache(usage = CacheConcurrencyStrategy.READ_WRITE) 
+@Cacheable
+@Cache(usage = CacheConcurrencyStrategy.READ_WRITE) 
 public class UserEntity {
 
 	@Id
